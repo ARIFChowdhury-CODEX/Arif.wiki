@@ -92,16 +92,7 @@ Key features include:
 
 ---
 
-## Policies and Commands
 
-### Privacy Policy
-We value your trust and ensure data protection with advanced encryption and transparent practices.
-
-### Commands for Profile Optimization
-- **Create a Profile Summary**: "Generate a professional profile summary for [name, role, and skills]."
-- **Build a Portfolio Section**: "Create a portfolio with challenges, solutions, and results."
-
----
 
 ## Contact Us
 
