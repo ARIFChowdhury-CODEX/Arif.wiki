@@ -7,7 +7,7 @@ Welcome to Codex Creative Studio's Learning Platform! Our courses are designed t
 ## Getting Started
 
 ### Step 1: Create Your Account
-1. Visit our website at [[codexcreativestudio.com](https://codexcreativestudio.com/)](https://codexcreativestudio.com).
+1. Visit our website at [codexcreativestudio.com](https://codexcreativestudio.com).
 2. Click on the **Sign Up** button in the top-right corner.
 3. Fill in your details, including your name, email address, and a secure password.
 4. Verify your email by clicking the link sent to your inbox.
@@ -105,7 +105,7 @@ Each course is structured to provide a rich learning experience:
 
 If you have questions or encounter any issues, feel free to reach out to our support team:
 
-📧 **Email**: [[support@codexcreativestudio.com](mailto:support@codexcreativestudio.com)](mailto:support@codexcreativestudio.com)  
+📧 **Email**: [support@codexcreativestudio.com](mailto:support@codexcreativestudio.com)  
 📞 **Phone**: +8801753058505  
 
 Happy learning with Codex Creative Studio!
